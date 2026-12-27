@@ -1,0 +1,89 @@
+{
+  "format": "planning-inputs-v1",
+  "assets": [
+    {
+      "group": "Barcelona",
+      "path": "Barcelona/Barcelona_flow.tntp",
+      "size": 116804,
+      "sha256": "cee8df9f7930e52d5779aa6d3c14b25bcede54582c827971b5b5b3fe2f6aa345",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Barcelona/Barcelona_flow.tntp"
+    },
+    {
+      "group": "Barcelona",
+      "path": "Barcelona/Barcelona_net.tntp",
+      "size": 244750,
+      "sha256": "74ea13010beca70c641417c38bc900d6d7a2a600f23f18f76e417f7090c69bbd",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Barcelona/Barcelona_net.tntp"
+    },
+    {
+      "group": "Chicago-Sketch",
+      "path": "Chicago-Sketch/ChicagoSketch_flow.tntp",
+      "size": 147094,
+      "sha256": "068ee541d0e4d06e1e829bebc629ecf18c0f1eaf3b8239aff82de7ac3631370b",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Chicago-Sketch/ChicagoSketch_flow.tntp"
+    },
+    {
+      "group": "Chicago-Sketch",
+      "path": "Chicago-Sketch/ChicagoSketch_net.tntp",
+      "size": 121396,
+      "sha256": "4396bff6101cb5ad3edaf0eb5b9aec051055cb7f0d85be907d24b43f98bf0027",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Chicago-Sketch/ChicagoSketch_net.tntp"
+    },
+    {
+      "group": "BE",
+      "path": "EPF/BE.csv",
+      "size": 1974555,
+      "sha256": "e05ce0b1d869bff23d81faac4737c623bfeedc65c1965d792c8b509e20c65a20",
+      "url": "https://zenodo.org/api/records/4624805/files/BE.csv/content"
+    },
+    {
+      "group": "DE",
+      "path": "EPF/DE.csv",
+      "size": 2412208,
+      "sha256": "e421cf4eb160cecfec6c7c8222e7168b3c751d0dd6771ba21401784f3f2a4565",
+      "url": "https://zenodo.org/api/records/4624805/files/DE.csv/content"
+    },
+    {
+      "group": "FR",
+      "path": "EPF/FR.csv",
+      "size": 1996871,
+      "sha256": "ee8b07cbf9204de8a222954936695fb36fb5d344a7ab4a4a9e27d4107d633a5d",
+      "url": "https://zenodo.org/api/records/4624805/files/FR.csv/content"
+    },
+    {
+      "group": "NP",
+      "path": "EPF/NP.csv",
+      "size": 2118914,
+      "sha256": "a077763129e9b01dc0f9d27ef4376db4c6bbbe3e16d3bb7df47a10b20d0fdee7",
+      "url": "https://zenodo.org/api/records/4624805/files/NP.csv/content"
+    },
+    {
+      "group": "Winnipeg",
+      "path": "Winnipeg/Winnipeg_flow.tntp",
+      "size": 115702,
+      "sha256": "6656dd38647f00879c31eeda533df8f34007e82cbbec03421457dfde2bae81a5",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Winnipeg/Winnipeg_flow.tntp"
+    },
+    {
+      "group": "Winnipeg",
+      "path": "Winnipeg/Winnipeg_net.tntp",
+      "size": 275051,
+      "sha256": "b7958f3a25f3d80890b2a4d5c534dc0820d1b4c8e8debb8ddbb5f9eb6f0fb593",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Winnipeg/Winnipeg_net.tntp"
+    },
+    {
+      "group": "chicago-regional",
+      "path": "chicago-regional/ChicagoRegional_flow.tntp",
+      "size": 2048998,
+      "sha256": "b4cbc629a5796fdb93af7ff59c8bf06abd6dea256ae82cfc0e96a277c5f6e15e",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/chicago-regional/ChicagoRegional_flow.tntp"
+    },
+    {
+      "group": "chicago-regional",
+      "path": "chicago-regional/ChicagoRegional_net.tntp",
+      "size": 1630299,
+      "sha256": "5134323ddb0a664d0265e45226250a55c6ce45055f7b4dd85638a7a1847bb0c2",
+      "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/chicago-regional/ChicagoRegional_net.tntp"
+    }
+  ]
+}
